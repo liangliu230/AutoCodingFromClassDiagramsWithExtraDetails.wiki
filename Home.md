@@ -16,8 +16,7 @@ Minor issues:
 3. Arrows can be refined.            
 4. Less levels. There are 5 levels, main interface, class diagram, field/method input, flow chart, flow chart nodes input.
    I think this can be shrink into 2 levels.           
-4. Contracts should be included in Debug.            
-
-5. Other problems. I will update them in the future.
+5. Contracts should be included in Debug.            
+6. Other problems. I will update them in the future.
 
  
